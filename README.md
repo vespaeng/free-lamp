@@ -1,4 +1,4 @@
-# CocricotLite
+# solidocto
 
 このリポジトリは、ぼいち（[@voich2014](https://twitter.com/voich2014)）が過去に  
 プライベートホームページ上で公開していた  **ジェネラティブアート作品**を  
